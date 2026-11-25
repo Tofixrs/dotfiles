@@ -95,6 +95,7 @@
       "https://nix-gaming.cachix.org"
       "https://hyprland.cachix.org"
       "https://sm-gui-editor.cachix.org"
+      "https://tofix-cache.cachix.org"
       "https://nix-community.cachix.org"
       "https://cache.nixos-cuda.org"
     ];
@@ -105,6 +106,7 @@
       "sm-gui-editor.cachix.org-1:sOHlz7KeslsRSBiGfE5G4Hbm7URIdtaI1zZSeL92m3s="
       "nix-community.cachix.org-1:mB9FSh9qf2dCimDSUo8Zy7bkq5CX+/rkCWyvRCYg3Fs="
       "cache.nixos-cuda.org:74DUi4Ye579gUqzH4ziL9IyiJBlDpMRn9MBN8oNan9M="
+      "tofix-cache.cachix.org-1:myU8xgZK0u4kkBPCBAlLH/8wCzw5Gn6OYpit6OsAhjU="
     ];
   };
 }
