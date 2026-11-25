@@ -72,6 +72,10 @@
       url = "github:Tofixrs/qs-config";
       inputs.nixpkgs.follows = "nixpkgs";
     };
+    GlobalPTT = {
+      url = "github:Tofixrs/GlobalPTT";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
     lanzaboote = {
       url = "github:nix-community/lanzaboote";
     };
