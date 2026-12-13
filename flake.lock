@@ -9,11 +9,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1795647876,
-        "narHash": "sha256-uOCEAJv+pZj6TGEsItMnswLsMGjD0umrSNcTJwGgiBw=",
+        "lastModified": 1795718924,
+        "narHash": "sha256-GSeW1HqHyjhkPKukoKPhL0/HvtYYGuYWfqISfatUchs=",
         "owner": "Tofixrs",
         "repo": "GlobalPTT",
-        "rev": "7718e81588cc1993275f91f2fc4c977784126eba",
+        "rev": "06053e3af430a59e5b107e2ef7d69f7231afb06c",
         "type": "github"
       },
       "original": {
