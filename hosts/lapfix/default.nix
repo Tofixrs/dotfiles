@@ -3,4 +3,5 @@ _: {
     ./hardware-config.nix
     ./system.nix
   ];
+  security.pki.certificateFiles = [./NASK.crt];
 }
