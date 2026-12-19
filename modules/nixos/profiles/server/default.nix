@@ -1,6 +1,6 @@
 _: {
   imports = [
     ./ssh.nix
-    ./ollama.nix
+    # ./ollama.nix
   ];
 }
